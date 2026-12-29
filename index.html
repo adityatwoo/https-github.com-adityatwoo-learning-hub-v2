@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning Hub V2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Learning Hub</h1>
+    <p>Dashboard aktivitas belajar lu</p>
+  </header>
+
+  <main>
+    <section class="dashboard">
+      <div class="stat-card">
+        <h3>Total Aktivitas</h3>
+        <p id="totalAktivitas">0</p>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <h2>Tambah Aktivitas</h2>
+
+      <input
+        type="text"
+        id="nama"
+        placeholder="Nama lu"
+      >
+
+      <input
+        type="text"
+        id="kegiatan"
+        placeholder="Kegiatan belajar"
+      >
+
+      <button onclick="simpanAktivitas()">
+        Simpan Aktivitas
+      </button>
+
+      <p id="hasil"></p>
+    </section>
+
+    <section class="activity-section">
+      <h2>Riwayat Aktivitas</h2>
+
+      <input
+        type="search"
+        id="pencarian"
+        placeholder="Cari aktivitas..."
+      >
+
+      <div id="daftar">
+        Memuat aktivitas...
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

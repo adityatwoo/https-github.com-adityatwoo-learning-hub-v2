@@ -1,0 +1,14 @@
+{
+  "name": "learning-hub-v2",
+  "version": "1.0.0",
+  "description": "Learning Hub V2",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "better-sqlite3": "^12.4.1",
+    "express": "^5.1.0"
+  }
+}
